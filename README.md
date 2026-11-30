@@ -13,13 +13,13 @@
 </pre>
 
 <p align=center>
-   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=patategrill&layout=compact&theme=dark&color=%230a0a0h&hide=shell,html"/>
+   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=patategrill&layout=compact&theme=dark&color=%230a0a0h"/>
 </p>
 
 
-## Currently work on: ​  
-**- MownOS :** An OS that display text (in developpement)  
+## Currently work on: ​ 
 **- EIL installer :** An auto-installer for some linux distro for those who want to simplify their lives with Linux  
+**- MownOS :** An OS that display text (in developpement)  
 
 ### My account :
 Root-me : [patategrill](https://www.root-me.org/patategrill)🧑‍💻  
